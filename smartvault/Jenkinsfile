@@ -1,0 +1,24 @@
+pipeline {
+  agent any
+  environment {
+    IMAGE_TAG = "${BUILD_NUMBER}"
+    REGISTRY = credentials('docker-registry')
+  }
+  stages {
+    stage('Checkout') { steps { checkout scm } }
+    stage('Backend tests') {
+      steps { sh 'python3 -m venv .venv && . .venv/bin/activate && pip install -r backend/requirements.txt && python -m compileall backend/app' }
+    }
+    stage('Frontend build') {
+      steps { dir('frontend') { sh 'npm ci || npm install; npm run build' } }
+    }
+    stage('Build images') {
+      steps { sh 'docker build -t $REGISTRY/smartvault-api:$IMAGE_TAG ./backend && docker build -t $REGISTRY/smartvault-web:$IMAGE_TAG ./frontend' }
+    }
+    stage('Push images') {
+      when { branch 'main' }
+      steps { sh 'docker push $REGISTRY/smartvault-api:$IMAGE_TAG && docker push $REGISTRY/smartvault-web:$IMAGE_TAG' }
+    }
+  }
+  post { always { cleanWs() } }
+}

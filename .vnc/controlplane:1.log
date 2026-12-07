@@ -1,0 +1,163 @@
+
+Xvnc TigerVNC 1.13.1 - built 2024-04-01 08:26
+Copyright (C) 1999-2022 TigerVNC Team and many others (see README.rst)
+See https://www.tigervnc.org for information on TigerVNC.
+Underlying X server release 12101011
+
+
+Sat Dec  5 13:31:10 2026
+ vncext:      VNC extension running!
+ vncext:      Listening for VNC connections on all interface(s), port 5901
+ vncext:      created VNC server for screen 0
+3NI3X0 New Xtigervnc server 'controlplane:1 (root)' on port 5901 for display :1.
+3NI3X0 Use xtigervncviewer -SecurityTypes None controlplane:1 to connect to the VNC server.
+/usr/bin/startxfce4: X server already running on display :1
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Could not resolve keysym XF86CameraAccessEnable
+> Warning:          Could not resolve keysym XF86CameraAccessDisable
+> Warning:          Could not resolve keysym XF86CameraAccessToggle
+> Warning:          Could not resolve keysym XF86NextElement
+> Warning:          Could not resolve keysym XF86PreviousElement
+> Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+> Warning:          Could not resolve keysym XF86MarkWaypoint
+> Warning:          Could not resolve keysym XF86Sos
+> Warning:          Could not resolve keysym XF86NavChart
+> Warning:          Could not resolve keysym XF86FishingChart
+> Warning:          Could not resolve keysym XF86SingleRangeRadar
+> Warning:          Could not resolve keysym XF86DualRangeRadar
+> Warning:          Could not resolve keysym XF86RadarOverlay
+> Warning:          Could not resolve keysym XF86TraditionalSonar
+> Warning:          Could not resolve keysym XF86ClearvuSonar
+> Warning:          Could not resolve keysym XF86SidevuSonar
+> Warning:          Could not resolve keysym XF86NavInfo
+Errors from xkbcomp are not fatal to the X server
+[mi] mieq: warning: overriding existing handler (nil) with 0x5e9dc235b580 for event 2
+[mi] mieq: warning: overriding existing handler (nil) with 0x5e9dc235b580 for event 3
+gpg-agent[24090]: directory '/root/.gnupg' created
+gpg-agent[24090]: directory '/root/.gnupg/private-keys-v1.d' created
+gpg-agent[24091]: gpg-agent (GnuPG) 2.4.4 started
+
+(xfwm4:24092): xfwm4-WARNING **: 13:31:11.156: Unsupported GL renderer (llvmpipe (LLVM 20.1.2, 256 bits)).
+xfce4-panel-Message: 13:31:12.126: Plugin "(null)-4" was not found and has been removed from the configuration
+Xlib:  extension "DPMS" missing on display ":1.0".
+
+(xfce4-power-manager:24133): xfce4-power-manager-WARNING **: 13:31:12.161: Monitor is not DPMS capable
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+
+(polkit-gnome-authentication-agent-1:24136): polkit-gnome-1-WARNING **: 13:31:12.209: Unable to determine the session we are in: No session for pid 24136
+
+** (xiccd:24145): WARNING **: 13:31:12.266: EDID is empty
+
+** (light-locker:24149): ERROR **: 13:31:12.482: session_id is not set, is /proc mounted with hidepid>0?
+xfce4-panel-Message: 13:31:14.542: Plugin "(null)-19" was not found and has been removed from the configuration
+
+(wrapper-2.0:24223): xfce4-power-manager-plugin-WARNING **: 13:31:15.346: Xfce4-power-manager: The panel plugin is present, so the tray icon gets disabled.
+Killing Xtigervnc process ID 24044...
+(xfce4-power-manager:24133): libxfce4ui-WARNING **: 13:41:43.852: ICE I/O Error
+
+(xfce4-power-manager:24133): libxfce4ui-WARNING **: 13:41:43.852: Disconnected from session manager.
+
+** (xfce4-power-manager:24133): WARNING **: 13:41:43.855: Error: The connection is closed
+
+
+** (xfce4-power-manager:24133): WARNING **: 13:41:43.855: Error: The connection is closed
+
+
+(Thunar:24121): thunar-WARNING **: 13:41:43.857: Name 'org.xfce.FileManager' lost on the message dbus.
+
+(Thunar:24121): thunar-WARNING **: 13:41:43.861: Name 'org.freedesktop.FileManager1' lost on the message dbus.
+Another notification daemon is running, exiting
+Another notification daemon is running, exiting
+
+** (xiccd:24145): WARNING **: 13:41:43.879: Exiting
+
+Sat Dec  5 13:41:43 2026
+ ComparingUpdateTracker: 0 pixels in / 0 pixels out
+ ComparingUpdateTracker: (1:-nan ratio)
+XIO:  fatal IO error 25 (Inappropriate ioctl for device) on X server ":1.0"
+      after 25 requests (25 known processed) with 0 events remaining.
+ success!
+gpg-agent[24091]: DBG: SIGCONT received - breaking select
+gpg-agent[24091]: SIGTERM received - shutting down ...
+gpg-agent[24091]: gpg-agent (GnuPG) 2.4.4 stopped
+
+Xvnc TigerVNC 1.13.1 - built 2024-04-01 08:26
+Copyright (C) 1999-2022 TigerVNC Team and many others (see README.rst)
+See https://www.tigervnc.org for information on TigerVNC.
+Underlying X server release 12101011
+
+
+Mon Dec  7 06:53:29 2026
+ vncext:      VNC extension running!
+ vncext:      Listening for VNC connections on all interface(s), port 5901
+ vncext:      created VNC server for screen 0
+3NI3X0 New Xtigervnc server 'controlplane:1 (root)' on port 5901 for display :1.
+3NI3X0 Use xtigervncviewer -SecurityTypes None controlplane:1 to connect to the VNC server.
+/usr/bin/startxfce4: X server already running on display :1
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Could not resolve keysym XF86CameraAccessEnable
+> Warning:          Could not resolve keysym XF86CameraAccessDisable
+> Warning:          Could not resolve keysym XF86CameraAccessToggle
+> Warning:          Could not resolve keysym XF86NextElement
+> Warning:          Could not resolve keysym XF86PreviousElement
+> Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+> Warning:          Could not resolve keysym XF86MarkWaypoint
+> Warning:          Could not resolve keysym XF86Sos
+> Warning:          Could not resolve keysym XF86NavChart
+> Warning:          Could not resolve keysym XF86FishingChart
+> Warning:          Could not resolve keysym XF86SingleRangeRadar
+> Warning:          Could not resolve keysym XF86DualRangeRadar
+> Warning:          Could not resolve keysym XF86RadarOverlay
+> Warning:          Could not resolve keysym XF86TraditionalSonar
+> Warning:          Could not resolve keysym XF86ClearvuSonar
+> Warning:          Could not resolve keysym XF86SidevuSonar
+> Warning:          Could not resolve keysym XF86NavInfo
+Errors from xkbcomp are not fatal to the X server
+[mi] mieq: warning: overriding existing handler (nil) with 0x5fdbd1bd2580 for event 2
+[mi] mieq: warning: overriding existing handler (nil) with 0x5fdbd1bd2580 for event 3
+
+(xfwm4:2401): xfwm4-WARNING **: 06:53:30.321: Unsupported GL renderer (llvmpipe (LLVM 20.1.2, 256 bits)).
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+
+(polkit-gnome-authentication-agent-1:2492): polkit-gnome-1-WARNING **: 06:53:33.261: Unable to determine the session we are in: No session for pid 2492
+
+** (xiccd:2509): WARNING **: 06:53:33.333: EDID is empty
+Xlib:  extension "DPMS" missing on display ":1.0".
+
+(xfce4-power-manager:2491): xfce4-power-manager-WARNING **: 06:53:33.362: Monitor is not DPMS capable
+
+** (light-locker:2512): ERROR **: 06:53:33.770: session_id is not set, is /proc mounted with hidepid>0?
+
+** (xiccd:2509): CRITICAL **: 06:53:33.936: device 'xrandr-default' does not exist
+Killing Xtigervnc process ID 2352...xfsettingsd: Another instance took over. Leaving...
+
+(xfce4-power-manager:2491): libxfce4ui-WARNING **: 07:00:16.495: ICE I/O Error
+
+(xfce4-power-manager:2491): libxfce4ui-WARNING **: 07:00:16.495: Disconnected from session manager.
+
+(xfce4-panel:2427): libxfce4ui-WARNING **: 07:00:16.504: ICE I/O Error
+
+(xfce4-panel:2427): libxfce4ui-WARNING **: 07:00:16.504: Disconnected from session manager.
+
+(xfce4-panel:2427): xfce4-panel-CRITICAL **: 07:00:16.504: Name org.xfce.Panel lost on the message dbus, exiting.
+
+(Thunar:2432): thunar-WARNING **: 07:00:16.549: Name 'org.xfce.FileManager' lost on the message dbus.
+
+(Thunar:2432): thunar-WARNING **: 07:00:16.549: Name 'org.freedesktop.FileManager1' lost on the message dbus.
+
+** (xiccd:2509): WARNING **: 07:00:16.625: Exiting
+Another notification daemon is running, exiting
+Another notification daemon is running, exiting
+
+** (xfce4-power-manager:2491): WARNING **: 07:00:16.665: Error: The connection is closed
+
+
+** (xfce4-power-manager:2491): WARNING **: 07:00:16.665: Error: The connection is closed
+
+ which seems to be deadlocked. Using SIGKILL!
+Cleaning stale X11 lock '/tmp/.X1-lock'!
+Cleaning stale X11 lock '/tmp/.X11-unix/X1'!
+XIO:  fatal IO error 25 (Inappropriate ioctl for device) on X server ":1.0"
+      after 25 requests (25 known processed) with 0 events remaining.

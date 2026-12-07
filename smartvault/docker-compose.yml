@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: smartvault
+      POSTGRES_USER: smartvault
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-localdevpassword}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U smartvault"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql://smartvault:${DB_PASSWORD:-localdevpassword}@db:5432/smartvault
+      SECRET_KEY: ${SECRET_KEY:-local-only-change-this}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-local-only-change-this-too}
+      UPLOAD_FOLDER: /app/uploads
+      STORAGE_MODE: ${STORAGE_MODE:-local}
+      S3_BUCKET: ${S3_BUCKET:-}
+      AWS_REGION: ${AWS_REGION:-ap-south-1}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      CORS_ORIGINS: http://localhost,http://localhost:5173
+    ports: ["5000:5000"]
+    volumes: [uploads:/app/uploads]
+    depends_on:
+      db: {condition: service_healthy}
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:5000/api
+    ports: ["80:80"]
+    depends_on: [api]
+volumes:
+  pgdata:
+  uploads:

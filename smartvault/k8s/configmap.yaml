@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: smartvault-config
+  namespace: smartvault
+data:
+  STORAGE_MODE: "local"
+  UPLOAD_FOLDER: "/app/uploads"
+  AWS_REGION: "ap-south-1"
+  CORS_ORIGINS: "http://localhost"
